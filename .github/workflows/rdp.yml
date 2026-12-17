@@ -19,7 +19,7 @@ jobs:
       shell: bash
       run: |
         choco install tailscale -y
-        /c/Program\ Files/Tailscale/tailscale.exe up --authkey "tskey-auth-keZZbyRHan11CNTRL-ZU39aYosJYHMgsNcbWTGYHDRdWfxCGv6E"
+        /c/Program\ Files/Tailscale/tailscale.exe up --authkey "tskey-auth-k5cRsPumZu11CNTRL-MVh3Nct7jRD36Ag6FomfRD8KmJRD4n3m5"
         IP=$(/c/Program\ Files/Tailscale/tailscale.exe ip -4)
         sleep 15
         URL=$IP
